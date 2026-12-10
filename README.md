@@ -86,41 +86,6 @@ Diseño y automatizo sistemas que conectan **infraestructura, redes y software**
 
 > La animación se regenera automáticamente cada día mediante GitHub Actions.
 
-## `> Proyectos destacados`
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">
-        <a href="https://github.com/SX110903/llm_dating_app">💜 LLMatch — Dating App con IA</a>
-      </h3>
-      <p>
-        Matching inteligente, historias y chat en tiempo real. Frontend con Next.js y backend en Go con JWT, PostgreSQL/PostGIS, WebSocket y arquitectura limpia.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&amp;logo=go&amp;logoColor=white" alt="Go" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/github/last-commit/SX110903/llm_dating_app?style=flat-square&amp;color=22d3ee&amp;label=%C3%BAltimo%20commit" alt="Último commit de LLMatch" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">
-        <a href="https://github.com/SX110903/php_project_web">🛡️ Secure App — Auth profesional</a>
-      </h3>
-      <p>
-        Autenticación y autorización con PHP, JWT, RBAC y una API REST. Incluye defensas CSRF/XSS/SQLi, rate limiting, Docker y CI/CD.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/PHP_8-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP 8" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/github/stars/SX110903/php_project_web?style=flat-square&amp;color=ec4899&amp;label=stars" alt="Estrellas de Secure App" />
-      </p>
-    </td>
-  </tr>
-</table>
-
 ## `> Conectemos`
 
 <div align="center">
