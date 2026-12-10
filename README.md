@@ -56,13 +56,7 @@ Diseño y automatizo sistemas que conectan **infraestructura, redes y software**
 
 </div>
 
-## `> Radar 2026`
 
-| Estado | Objetivo | Enfoque |
-|:--:|---|---|
-| 🟢 En progreso | **AWS Cloud Practitioner** | Fundamentos cloud, seguridad y costes |
-| 🟢 En progreso | **Kubernetes — ruta CKA** | Administración y troubleshooting |
-| 🟣 Siguiente | **CCNA** | Switching, routing y servicios IP |
 
 ## `> Métricas en tiempo real`
 
